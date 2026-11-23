@@ -52,8 +52,8 @@ Group members should recieve an invite in their email. Once they accept everyone
 ### 2. Implementing New Features 
 1. Each group member should select a feature from the list below to implement
  - Allow users to specify the character for the box
- - Allow users to specify a message inside the box
- - Add a check to ensure user input is positive
+ - Allow users to specify a fill character 
+ - Add a check to ensure user input is not negative
 
 2. Each group member should create a new branch to work on
 ```bash
@@ -63,5 +63,5 @@ git switch -c <branch-name>
 
 3. Implement your feature
 4. Create a Pull Request (PR) for your branch 
-5. Get a group member to approve your PR and then merge
+5. Get a group member to reviewa and approve your PR and then merge
 
