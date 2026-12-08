@@ -21,13 +21,12 @@ Official documentation for this process is available [here](https://docs.github.
 
 Make Pull Requests for each branch _**in order**_ (`feat/merge-1`, `feat/merge-2`, etc) and try merging them into main! Some of them will have merge conflicts you have to resolve.
 
-### 3. Setup your Development Enviornment
-1. Create a virtual enviornment to isolate dependencies:
+### 3. Setup your Development Environment
+1. Create a virtual environment to isolate dependencies:
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 ```
-
 2. Install project dependencies
 ```bash
 pip install --group dev
